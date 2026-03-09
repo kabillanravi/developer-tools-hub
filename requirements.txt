@@ -1,0 +1,3 @@
+nicegui
+qrcode
+pillow
