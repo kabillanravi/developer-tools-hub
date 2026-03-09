@@ -174,7 +174,10 @@ color:white !important;
 </style>
 """)
 
-
+ui.add_head_html("""
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8713633340445439"
+crossorigin="anonymous"></script>
+""")
 # ---------------- UI ----------------
 with ui.column().classes('items-center w-full'):
 
